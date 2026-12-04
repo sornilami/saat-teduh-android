@@ -1,0 +1,28 @@
+SAAT TEDUH bersama SORNI LAMI — Paket Sumber untuk Build Android di Cloud
+
+Paket ini disiapkan agar proses build Android dapat dilakukan oleh GitHub Actions (komputer cloud), bukan laptop pengguna.
+
+Isi saat ini:
+- Aplikasi Flutter awal dengan halaman renungan dari Supabase.
+- Login admin dan pemeriksaan role admin.
+- Dashboard admin untuk membuat, mengedit, menerbitkan, dan menghapus renungan.
+- Workflow GitHub Actions untuk menghasilkan APK release di cloud.
+
+Catatan penting:
+- Ini masih tahap awal dan belum merupakan aplikasi final yang siap Play Store.
+- Modul Alkitab online, kuis penuh, jurnal doa, favorit, unggah gambar dari aplikasi, pengujian, ikon, kebijakan privasi, dan penandatanganan rilis perlu diselesaikan sebelum publikasi.
+- APK yang dibangun oleh workflow ini adalah APK uji; jangan menganggapnya sudah siap Play Store.
+- Supabase publishable/anon key harus diatur di lib/main.dart. Jangan pernah memasukkan service_role key ke aplikasi.
+
+LANGKAH SEKARANG:
+1. Buat akun GitHub jika belum punya: https://github.com/
+2. Buat repository baru bernama saat-teduh-android.
+3. Unggah semua isi folder paket ini ke repository tersebut (termasuk folder .github).
+4. Buka tab Actions di repository.
+5. Pilih workflow "Build Android APK" lalu klik "Run workflow".
+6. Setelah selesai, unduh artifact bernama saat-teduh-android-apk.
+
+Jika belum pernah memakai GitHub, jangan lakukan dulu. Minta panduan satu langkah demi satu langkah.
+
+Supabase project URL:
+https://fywfazpidfpqivvjyzgy.supabase.co
